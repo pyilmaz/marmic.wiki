@@ -23,7 +23,7 @@ Go to http://gensc.org/ and have a look at the Genomic Standards Consortium orga
     * _MIGS/MIMS_
     * _MIMARKS_
     * _EnvO_
- 
+
 4. 	Describe what a structured comment is 
 Hints: 
 http://www.ncbi.nlm.nih.gov/genbank/structuredcomment.html
