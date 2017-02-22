@@ -1,9 +1,29 @@
-1. 	Define sequence contextual data and give some examples 
-2. 	Go to http://gensc.org/ and have a look at the Genomic Standards Consortium organization, activities and projects 
-3. 	Briefly describe what the following projects are about: 
-• 	MIGS/MIMS 
-•	 MIMARKS
-•	 GCDML 
+Contextual data (also called "metadata") are secondary data (information) attached to primary sequence data. In simple words, it is "data about data". Contextual data describes aspects of a sequence(s) like:
+
+1. origin of a sample and the corresponding environmental parameters
+    * site characteristics (longitude, latitude, depth, altitude, temperature ...)
+    * chemical parameters (pH, nitrate, phosphate ...)
+
+2. processing of a sample resulting in sequence information
+    * PCR primers
+    * cloning vectors
+
+__Why is contextual data important?__
+
+Because only these additional data allow turning primary sequence information into sound biological knowledge. An example:
+A 16S rRNA sequence deposited in the public databases annotated as "uncultured bacterium", but without any additional information (contextual data) is of limited use only. In contrast, if it was just supplemented with the sample location (latitude, longitude, time, depth) it can already be used to:
+* investigate the geography of the sequence
+* link the sequence with specific habitat conditions
+* integrate the diversity data with functional data from (meta)genomic surveys
+* supplement the sequence information with data from remote sensing surveys
+
+## 1. Inform yourself about contextual data and standards.
+Go to http://gensc.org/ and have a look at the Genomic Standards Consortium organization, activities and projects 
+* _Briefly describe what the following projects are about:_
+    * _MIGS/MIMS_
+    * _MIMARKS_
+    * _EnvO_
+ 
 4. 	Describe what a structured comment is 
 Hints: 
 http://www.ncbi.nlm.nih.gov/genbank/structuredcomment.html
