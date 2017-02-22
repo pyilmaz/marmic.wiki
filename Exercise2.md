@@ -17,7 +17,7 @@ A 16S rRNA sequence deposited in the public databases annotated as "uncultured b
 * integrate the diversity data with functional data from (meta)genomic surveys
 * supplement the sequence information with data from remote sensing surveys
 
-## 1. Inform yourself about contextual data and standards.
+## 1. Inform yourself about contextual data and standards
 Go to http://gensc.org/ and have a look at the Genomic Standards Consortium organization, activities and projects 
 * _Briefly describe what the following projects are about:_
     * _MIGS/MIMS_
