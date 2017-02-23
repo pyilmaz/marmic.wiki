@@ -6,22 +6,23 @@ There are two types of sequence alignment, global and local. In global alignment
 
 Dynamic programming is a computational method that is used to align two protein or nucleic acid sequences. The method compares every pair of characters in the two sequences and generates an alignment. This alignment will include matched and mismatched characters and gaps in the two sequences that are positioned so that the number of matches between identical or related characters is the maximum possible. The dynamic programming algorithm provides a reliable computational method for aligning DNA and protein sequences. The method has been proven mathematically to produce the best or optimal alignment between two sequences under a given set of match conditions.
 
-## 1. Basic Concepts
+## 1. Basic concepts
 * _Why do we need to do sequence comparisons?_
 * _What do you need for an assessment of how similar 2 sequences are to each other?_
 * _“Align” the following symbol sequences by hand, i.e. position identical letters vertically to each other and connect them by a vertical line. Represent gaps (insertions, deletions) by "-"_
+
 D A R L I N G
+
 A I R L I N E
-4. 	Which edit-operations do you know?
-a. 	What is the unit cost model
-b. 	Calculate identity and edit-distance of the sequences in exercise 3.
-c. 	Now, calculate the identity score of your alignment in 3
-5. 	Calculate the similarity score according to the BLOSUM62 substitution matrix (see page 6) for the following alignment.
-SKLQETMKCV
- | |     |  |  |     |     |
-SKGQETIKMV
 
+* _Which edit-operations do you know?_
+* _What is the unit cost model?_
+* _Calculate identity and edit-distance of the sequences in question 3_
+* _Now, calculate the identity score of your alignment in question 3_
+* _Calculate the similarity score according to the BLOSUM62 substitution matrix (see page 6) for the following alignment_
+![](https://github.com/pyilmaz/marmic/blob/master/graphics/Slide1.jpg)
 
+## 2. Alignments using matrices
 7. 	Construct a “dotplot” for the following 2 sequences, i.e. for identical symbols, mark the respective square by a diagonal: What does the alignment look like? (is more than one alignment possible?)
 	G	A	A	T	C	T	A	C	C
 A									
