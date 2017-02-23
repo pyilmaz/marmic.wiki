@@ -5,4 +5,5 @@ In this repo, you will find all exercises, plus all the sequence files you will 
 * [[Exercise2-Sequence Contextual Data and Standards|Exercise2]]
 * [[Exercise3-Dynamic Programming|Exercise3]]
 * [[Exercise4-Command Line BLAST|Exercise4]]
-* [[Optional: Exercise5-Secondary Databases and Motif Searches|Exercise5]]
+* [[Exercise5-Command Line HMMER|Exercise5]]
+* [[Optional Exercise-Secondary Databases and Motif Searches|Exercise6]]
