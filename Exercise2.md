@@ -42,4 +42,6 @@ You have extracted DNA, successfully amplified and sequenced 16S rRNA sequences 
 Hints: http://en.wikipedia.org/wiki/Negev and http://www.environmentontology.org/Browse-EnvO
 
 ## 4. Fill in a basic contextual data file
-Now let's simulate the type of work that you have to do before submitting sequences to a database, and if you want all the wonderful contextual data that you have to be included as well. Go to MG-RAST's [MetaZen tool](http://metagenomics.anl.gov/mgmain.html?mgpage=metazen2)
+Now let's simulate the type of work that you have to do before submitting sequences to a database, and if you want all the wonderful contextual data that you have to be included as well. Go to MG-RAST's [MetaZen tool](http://metagenomics.anl.gov/mgmain.html?mgpage=metazen2).
+
+Let's imagine that you 16S rRNA amplicon sequences from a water column sample, and you've amplified the V3-V4 region. Select the correct options in the configuration window of MetaZen to customize the spreadsheet template. Using the [[course_seq.fasta|excel file]], and your imagination, fill in this template.
