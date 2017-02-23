@@ -28,20 +28,18 @@ Go to http://gensc.org/ and have a look at the Genomic Standards Consortium orga
     * _Nucleic acid sequence source_
     * _Investigation_
 
-## 2. BLABLA
+## 2. Submitting contextual data
 Visit the [submission help page](http://gensc.org/mixs/submit-mixs-metadata/) on the GSC website.
-4. 	Describe what a structured comment is 
-Hints: 
-http://www.ncbi.nlm.nih.gov/genbank/structuredcomment.html
-http://wiki.gensc.org/index.php?title=Proposal.007:Structured_Comment 
+* _Which sequence databases accept sequences with MIxS contextual data_?
+* _Find an example records in NCBI's BioSample database that match the following conditions:_
+    * _soil metagenome_
+    * _amplicon sequences from a human stool sample_
+
 
 ## 3. Ontologize your sample
 You have extracted DNA, successfully amplified and sequenced 16S rRNA sequences from soil samples obtained from arid and hyperarid soils in the Negev Desert, Israel. Select appropriate terms on biome, environmental feature and environmental material level from the EnvO ontology to describe the environment of your samples. 
-Hints: 
-http://en.wikipedia.org/wiki/Negev
-http://www.ebi.ac.uk/ontology-lookup/browse.do?ontName=ENVO 
 
-## 4. Fill out a basic contextual data file
+Hints: http://en.wikipedia.org/wiki/Negev and http://www.environmentontology.org/Browse-EnvO
 
-Use the fasta file with three sequences (course_seq.fasta) and the contextual data sheet (course_seq_meta.xls) to provide the required information. 
-Remember to follow the syntax rules for filling in metadata values!
+## 4. Fill in a basic contextual data file
+Now let's simulate the type of work that you have to do before submitting sequences to a database, and if you want all the wonderful contextual data that you have to be included as well. Go to MG-RAST's [MetaZen tool](http://metagenomics.anl.gov/mgmain.html?mgpage=metazen2)
