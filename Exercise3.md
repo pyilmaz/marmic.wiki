@@ -19,8 +19,9 @@ A I R L I N E
 * _What is the unit cost model?_
 * _Calculate identity and edit-distance of the sequences in question 3_
 * _Now, calculate the identity score of your alignment in question 3_
-* _Calculate the similarity score according to the BLOSUM62 substitution matrix (see page 6) for the following alignment_
-![](https://github.com/pyilmaz/marmic/blob/master/graphics/Slide1.jpg)
+* _Calculate the similarity score according to the BLOSUM62 substitution matrix (see here) for the following alignment_
+
+<img src="https://github.com/pyilmaz/marmic/blob/master/graphics/Slide1.jpg" width="48">
 
 ## 2. Alignments using matrices
 7. 	Construct a “dotplot” for the following 2 sequences, i.e. for identical symbols, mark the respective square by a diagonal: What does the alignment look like? (is more than one alignment possible?)
