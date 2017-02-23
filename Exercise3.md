@@ -19,57 +19,44 @@ A I R L I N E
 * _What is the unit cost model?_
 * _Calculate identity and edit-distance of the sequences in question 3_
 * _Now, calculate the identity score of your alignment in question 3_
-* _Calculate the similarity score according to the BLOSUM62 substitution matrix (see here) for the following alignment_
+* _Calculate the similarity score according to the BLOSUM62 substitution matrix (see [here](https://github.com/pyilmaz/marmic/blob/master/graphics/Slide6.jpg) for BLOSUM62) for the following alignment_
 
-<img src="https://github.com/pyilmaz/marmic/blob/master/graphics/Slide1.jpg" width="48">
+<img src="https://github.com/pyilmaz/marmic/blob/master/graphics/Slide1.jpg" width="120" align="middle">
 
 ## 2. Alignments using matrices
-7. 	Construct a “dotplot” for the following 2 sequences, i.e. for identical symbols, mark the respective square by a diagonal: What does the alignment look like? (is more than one alignment possible?)
-	G	A	A	T	C	T	A	C	C
-A									
-A									
-T									
-A									
-A									
-C									
-C									
-G									
+* _Construct a “dotplot” for the following 2 sequences, i.e. for identical symbols, mark the respective square by a diagonal: What does the alignment look like? (is more than one alignment possible?)_
 
-8. 	What is “Dynamic Programming” (DP)?
-9. 	Calculate the Dynamic Programming-Matrix for a global alignment (Needleman-Wunsch algorithm) and infer the optimal global alignment(s) for the given sequences. Scoring:  s(a,a) = 1; s(a,b) = -1; s(a,-) = s(-,a) = -1 
+<img src="https://github.com/pyilmaz/marmic/blob/master/graphics/Slide2.jpg" width="800" align="middle">
+	
+* _What is “Dynamic Programming” (DP)?_
 
+* _Calculate the Dynamic Programming-Matrix for a global alignment (Needleman-Wunsch algorithm) and infer the optimal global alignment(s) for the given sequences_
 
+_Use the following scoring:_
 
-	-	A	G	A	T	T	G	C
--								
-A								
-T								
-A								
-T								
-G								
-C								
+    s(a,a) = 1
 
-a. 	How is the matrix initialized for a global alignment? 
-b. 	Why? 
-c. 	Which three cases have to be checked for each cell of the matrix? 
-d. 	Where in the matrix is the trivial solution of the DP approach stored?
-e. 	With respect to the comparison of the two sequences: what does each cell of the 2D-matrix stand for?
+    s(a,b) = -1
 
+    s(a,-) = s(-,a) = -1 
 
+<img src="https://github.com/pyilmaz/marmic/blob/master/graphics/Slide3.jpg" width="800" align="middle">						
 
-10.	 Calculate the Dynamic Programming-Matrix for a local alignment (Smith-Waterman algorithm) and infer the optimal local alignment for the given sequences. 
-Scoring:  s(a,a) = 1; s(a,b) = -1; s(a,-) = s(-,a) = -1 
+     * _How is the matrix initialized for a global alignment? Why?_ 
+     * _Which three cases have to be checked for each cell of the matrix?_
+     * _Where in the matrix is the trivial solution of the DP approach stored?_
+     * _With respect to the comparison of the two sequences: what does each cell of the 2D-matrix stand for?_
 
-	-	T	G	G	C	A	G	A	C	A
--										
-A										
-G										
-C										
-A										
-A										
-G										
-A										
-T										
+* _Calculate the Dynamic Programming-Matrix for a local alignment (Smith-Waterman algorithm) and infer the optimal local alignment for the given sequences_
+
+_Use the following scoring:_
+
+    s(a,a) = 1
+
+    s(a,b) = -1
+
+    s(a,-) = s(-,a) = -1 
+					
 
 a. 	How is the matrix initialized for a local alignment?
 b. 	Why?
