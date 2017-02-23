@@ -42,6 +42,7 @@ _Use the following scoring:_
 
 <img src="https://github.com/pyilmaz/marmic/blob/master/graphics/Slide3.jpg" width="800" align="middle">						
 
+* _Consider the following questions:_
      * _How is the matrix initialized for a global alignment? Why?_ 
      * _Which three cases have to be checked for each cell of the matrix?_
      * _Where in the matrix is the trivial solution of the DP approach stored?_
@@ -56,20 +57,24 @@ _Use the following scoring:_
     s(a,b) = -1
 
     s(a,-) = s(-,a) = -1 
+
+<img src="https://github.com/pyilmaz/marmic/blob/master/graphics/Slide4.jpg" width="800" align="middle">
 					
+* _Consider the following questions:_
+    * _How is the matrix initialized for a local alignment? Why?_
+    * _Which additional criterion (compared to the global alignment matrix) has to be added in the evaluation of each cell of the matrix?_
 
-a. 	How is the matrix initialized for a local alignment?
-b. 	Why?
+## 3. Some fun with dotplots
+Two sequences (S1 and S2) encode proteins of different domain architecture. S1 and S2 are to be compared by means of a dotplot. Consider the following cases and draw the corresponding dotplots: 
+* _S1 and S2 are identical_
+* _S1 and S2 have only one similar domain at their 5'-ends_
+* _S1 and S2 each consist of 2 domains that are similar in the two sequences but their order is switched_
+* _S1 and S2 each consist of 2 domains that are similar in the two sequences but the 5’¬terminal domain of S1 is inverted in S2_ 
+* _S2 lacks the middle domain of 3 S1 domains 
+* _S2 consists of a repeat of 3 domains that are similar to the 5’-terminal domain of 3 S1 domains_
 
+<img src="https://github.com/pyilmaz/marmic/blob/master/graphics/Slide5.jpg" width="800" align="middle">
 
-c.	Which additional criterion (compared to the global DP matrix) has to be added in the evaluation of each cell of the matrix?
-11. 	Two sequences (S1 and S2) encode proteins of different domain architecture. S1 and S2 are to be compared by means of a dotplot. Consider the following cases and draw the corresponding dotplots: 
-a. 	S1 and S2 are identical 
-b.	 S1 and S2 have only one similar domain at their 5’-ends 
-c. 	S1 and S2 each consist of 2 domains that are similar in the two sequences but their order is switched 
-d. 	S1 and S2 each consist of 2 domains that are similar in the two sequences but the 5’¬terminal domain of S1 is inverted in S2 
-e.	 S2 lacks the middle domain of 3 S1 domains 
-f. 	S2 consists of a repeat of 3 domains that are similar to the 5’-terminal domain of 3 S1 domains 
  
 
 
