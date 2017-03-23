@@ -1,5 +1,7 @@
-Normally (but not today because everything is installed) you need a local BLAST installation, as well as locally stored databases to search against (download weekly updates from NCBI: nr, nt, or your own personal sequence databases)
-Sequence database: specially formatted multifasta file of sequences. Remember multifasta format: (in this example: nucleotide sequences; can be also protein sequences!):
+Normally (but not today because everything is installed) you need a local BLAST installation, as well as locally stored databases to search against (for example you can download NR or NT from NCBI, or create your own personal sequence database)
+
+What is a sequence database? specially formatted multifasta file, used as "target" in BLAST sequence searches. The target database is almost always larger, and contains sequences with known annotations (i.e. if it is a protein sequence, you would have an idea of its function, or for a 16S rRNA sequence, you would know the taxonomic identity). 
+
 1. 	You want to format a 16S rRNA database
 •	Find the files ‘marmic_aquificae_db.fasta.tar.gz’ (database) and ‘marmic_16Sseq.fasta.tar.gz’ (query) under:
 CMS/marmic_general/MSc/Class_of_2014/Practical_Courses/Bioinformatics/
