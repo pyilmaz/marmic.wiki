@@ -34,7 +34,7 @@ _From these regular expressions, infer a valid string for the regular expression
       D=R1*⊗(R2⋃R3)⊗(R1⋃R2⋃R3)*⨂R3*  
 
 _Remember definitions from the lecture: R is called a regular expression, if R is:_
-	
+
       * _a symbol s from the alphabet Σ_
       * _the empty string ε_
       * _the empty language Ø_
