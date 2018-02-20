@@ -3,7 +3,7 @@ In this exercise we will focus on getting together information on the archaeon �
 In the first part of the exercise we will gather information on our archaeon’s identity, relatives, and general phenotype, growth characteristics etc…
 Start browsing the “List of Prokaryotic Species with Standing in Nomenclature” (LPSN) website at:  
 
-http://www.bacterio.cict.fr
+http://www.bacterio.net/
 
 This is an excellent hand-made resource for all your needs in cultured bacterial and archaeal species; current name, original publication, or classification.
 Search this website to answer the following questions:
