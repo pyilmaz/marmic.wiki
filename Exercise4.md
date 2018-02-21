@@ -63,7 +63,7 @@ In order to make more sense of the output and results, you will need to retrieve
 
 * _Now we want to join the output file, and the taxonomic classification, but first we have to make a few modifications in the blast results output file, and the tax.txt file. We need to replace the “space” character in the tax.txt file with a “tab” character, in order to do this, we use the sed command:_
 
-        sed 's/ /\t' tax.txt > tax_repl.txt
+        sed 's/ /\t/' tax.txt > tax_repl.txt
 
 _Then we need to sort the blast output file and the tax_repl.txt file:_
         
