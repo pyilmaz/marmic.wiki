@@ -9,7 +9,8 @@ For simplicity, we are providing you with aligned methyl-coenzyme M reductase al
 
 ## 1. Building the profile HMM
 
-* _ Firstly, download the file "marmic_mcrA.fa"_ from:_https://github.com/pyilmaz/marmic/blob/master/sequences/marmic_mcrA.fa_
+* _ Firstly, download the file "marmic_mcrA.fa" from:_
+_https://github.com/pyilmaz/marmic/blob/master/sequences/marmic_mcrA.fa_
 
 _The file contains 15 aligned mcrA sequences, which represent the alpha subunit of methyl coenzyme M reductase, also called coenzyme-B sulfoethylthiotransferase. We obtained the alignments from an excellent resource called "[FunGene](http://fungene.cme.msu.edu/)"._
 
