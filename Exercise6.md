@@ -33,7 +33,7 @@ _From these regular expressions, infer a valid string for the regular expression
       C=R2*⊗(R2⋃R3)⊗R3⨂R1  
       D=R1*⊗(R2⋃R3)⊗(R1⋃R2⋃R3)*⨂R3*  
 
-_Remember definitions from the lecture:
+_Remember these definitions from the lecture:_
 
       * _a symbol s from the alphabet Σ_
       * _the empty string ε_
