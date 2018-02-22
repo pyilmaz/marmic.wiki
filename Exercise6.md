@@ -23,7 +23,7 @@ This is an easy and short exercise designed to accompany lectures 4 and 5 (patte
 * _How do profiles differ from patterns?_
 * _Go to EBI and link to Interpro. What is special about the Interpro database compared to protein classification databases such as Prosite and Pfam?_
 * _Do a search in Interpro (go to InterProScan along the left panel) with the sulfatase.fasta and compare the result you get with that in exercise 3_
-* _Given: three regular expressions 
+* _Given: three regular expressions_
    
       R1={a} 
       R2={G,C} 
@@ -33,7 +33,7 @@ _From these regular expressions, infer a valid string for the regular expression
       C=R2*⊗(R2⋃R3)⊗R3⨂R1  
       D=R1*⊗(R2⋃R3)⊗(R1⋃R2⋃R3)*⨂R3*  
 
-_Remember definitions from the lecture: R is called a regular expression, if R is:_
+_Remember definitions from the lecture:
 
       * _a symbol s from the alphabet Σ_
       * _the empty string ε_
