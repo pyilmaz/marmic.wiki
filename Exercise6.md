@@ -18,7 +18,7 @@ This is an easy and short exercise designed to accompany lectures 4 and 5 (patte
       GSAGTGKS
       AQLTRGKT
 
-      * _How many proteins containing your pattern do you find in SwissProt for Planctomycetes? (Use the box on the right site of the ScanProsite website at EXPASY Prosite)_ 
+* _How many proteins containing your pattern do you find in SwissProt for Planctomycetes? (Use the box on the right site of the ScanProsite website at EXPASY Prosite)_ 
 
 * _How do profiles differ from patterns?_
 * _Go to EBI and link to Interpro. What is special about the Interpro database compared to protein classification databases such as Prosite and Pfam?_
